@@ -1,0 +1,25 @@
+[
+    {
+        "id": "qr-studio",
+        "name": "Aroviq QR Studio",
+        "description": "Advanced QR generator with logo embedding",
+        "url": "https://siddharth-balakrishnan.github.io/aroviq-qr/",
+        "tags": [
+            "utility",
+            "design"
+        ],
+        "private": false
+    },
+    {
+        "id": "deshran-admin",
+        "name": "DeshRan Admin",
+        "description": "Internal analytics dashboard",
+        "url": "https://admin.deshran.tech",
+        "tags": [
+            "sports",
+            "ai"
+        ],
+        "private": true,
+        "pin": "5145"
+    }
+]
